@@ -20,10 +20,10 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-      - name: Install Rust 1.97.1
+      - name: Install Rust 1.101.0
         run: |
-          rustup toolchain install 1.97.1 --profile minimal --component rustfmt,clippy
-          rustup default 1.97.1
+          rustup toolchain install 1.101.0 --profile minimal --component rustfmt,clippy
+          rustup default 1.101.0
       - name: Install configured ShellCheck and Deno
         uses: jdx/mise-action@9149ea85001c7435d5a66bb127d6a1b6227cb0a5 # v5.0.0
         with:
@@ -66,10 +66,10 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Install Rust 1.97.1
+      - name: Install Rust 1.101.0
         run: |
-          rustup toolchain install 1.97.1 --profile minimal --component clippy
-          rustup default 1.97.1
+          rustup toolchain install 1.101.0 --profile minimal --component clippy
+          rustup default 1.101.0
       - name: Check Windows code
         run: cargo clippy --locked --all-targets -- -D warnings
       - name: Install configured Deno
