@@ -25,7 +25,7 @@ jobs:
           rustup toolchain install 1.101.0 --profile minimal --component rustfmt,clippy
           rustup default 1.101.0
       - name: Install configured ShellCheck and Deno
-        uses: jdx/mise-action@9149ea85001c7435d5a66bb127d6a1b6227cb0a5 # v5.0.0
+        uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
         with:
           version: 2026.9.12
           install_args: shellcheck deno
@@ -42,7 +42,7 @@ jobs:
         with:
           fetch-depth: 0
       - name: Install mise and configured Rust
-        uses: jdx/mise-action@9149ea85001c7435d5a66bb127d6a1b6227cb0a5 # v5.0.0
+        uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
         with:
           version: 2026.9.12
           install_args: rust deno
@@ -73,7 +73,7 @@ jobs:
       - name: Check Windows code
         run: cargo clippy --locked --all-targets -- -D warnings
       - name: Install configured Deno
-        uses: jdx/mise-action@a5ec3d509d64a7ab52a24d42140b1d69468bb72d # v5.7.1
+        uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
         with:
           version: 2026.9.12
           install_args: deno
